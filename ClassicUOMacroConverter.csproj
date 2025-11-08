@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net9.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyName>ClassicUO.MacroConverter</AssemblyName>
+		<RootNamespace>ClassicUO.MacroConverter</RootNamespace>
+		<Version>1.0.0</Version>
+		<Authors>canerksk</Authors>
+		<Description>Converts Ultima Online OSI client macros to ClassicUO format</Description>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Remove="SDL3-CS\**" />
+		<Compile Include="SDL3-CS\SDL3\SDL3.Legacy.cs" />
+	</ItemGroup>
+	
+</Project>
